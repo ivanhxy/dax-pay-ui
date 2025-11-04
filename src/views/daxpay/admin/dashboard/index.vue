@@ -1,7 +1,7 @@
 <template>
   <div class="indexPage">
     <div class="datequeryBox">
-      <a-alert message="欢 迎 使 用 DaxPay 运 营 端" type="info" />
+      <a-alert message="欢迎使用 NextAI Pay Center 运营端" type="info" />
       <div class="date">
         <a-range-picker
           v-model:value="dateValue"
