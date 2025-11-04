@@ -382,7 +382,7 @@
     reader.onload = () => {
       // 读取结果
       form.value[fieldName] = (reader.result as string)?.split(',')[1]
-      createMessage.success(`${info.file.name} 上传成功!`)
+      createMessage.success(`${info.file.name} 文件读取成功!`)
       formRef.value?.validateFields(fieldName)
     }
     // 读取文件为base64文本
