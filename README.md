@@ -1,6 +1,6 @@
-# DaxPay多商户前端
+# NextAI Pay Center
 
-## 简绍
+## 简介
 vite5 + vue3.4 + vben admin2 + antd vue4 搭建
 
 ## 系统环境要求

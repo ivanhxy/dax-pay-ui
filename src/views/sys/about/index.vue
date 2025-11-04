@@ -3,8 +3,7 @@
     <template #headerContent>
       <div class="flex justify-between items-center">
         <span class="flex-1">
-          <a :href="GITHUB_URL" target="_blank">{{ name }}</a>
-          是DaxPay多商户支付管理系统的前端项目，基于Vue3.0、Vite、 Ant-Design-Vue 、TypeScript实现。
+          {{ name }} 是 NextAI Pay Center 支付管理系统的前端项目，基于 Vue3.0、Vite、Ant-Design-Vue、TypeScript 实现。
         </span>
       </div>
     </template>
@@ -18,7 +17,6 @@
   import { Tag } from 'ant-design-vue'
   import { PageWrapper } from '@/components/Page'
   import { Description, DescItem, useDescription } from '@/components/Description'
-  import { GITHUB_URL, SITE_URL, DOC_URL } from '@/settings/siteSetting'
 
   const { pkg, lastBuildTime } = __APP_INFO__
 
@@ -28,7 +26,6 @@
   const devSchema: DescItem[] = []
 
   const commonTagRender = (color: string) => (curVal) => h(Tag, { color }, () => curVal)
-  const commonLinkRender = (text: string) => (href) => h('a', { href, target: '_blank' }, text)
 
   const infoSchema: DescItem[] = [
     {
@@ -41,29 +38,11 @@
       field: 'lastBuildTime',
       render: commonTagRender('blue'),
     },
-    {
-      label: '文档地址',
-      field: 'doc',
-      render: commonLinkRender('文档地址'),
-    },
-    {
-      label: '预览地址',
-      field: 'preview',
-      render: commonLinkRender('预览地址'),
-    },
-    {
-      label: 'Github',
-      field: 'github',
-      render: commonLinkRender('Github'),
-    },
   ]
 
   const infoData = {
     version,
     lastBuildTime,
-    doc: DOC_URL,
-    preview: SITE_URL,
-    github: GITHUB_URL,
   }
 
   Object.keys(dependencies).forEach((key) => {

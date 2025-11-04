@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 项目概述
 
-DaxPay多商户前端是一个基于 **Vite 5 + Vue 3.4 + Vben Admin 2 + Ant Design Vue 4** 构建的多租户支付管理系统前端项目。该项目使用 **pnpm workspace** 进行 monorepo 管理,支持运营端和商户端两个独立应用的开发和部署。
+NextAI Pay Center 是一个基于 **Vite 5 + Vue 3.4 + Vben Admin 2 + Ant Design Vue 4** 构建的多租户支付管理系统前端项目。该项目使用 **pnpm workspace** 进行 monorepo 管理,支持运营端和商户端两个独立应用的开发和部署。
 
 ## 项目环境要求
 

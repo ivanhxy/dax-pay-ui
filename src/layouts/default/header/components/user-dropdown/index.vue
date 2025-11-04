@@ -21,7 +21,6 @@
   import { Dropdown, } from 'ant-design-vue'
   import type { MenuInfo } from 'ant-design-vue/lib/menu/src/interface'
   import { computed, ref, reactive } from 'vue'
-  import { DOC_URL } from '@/settings/siteSetting'
   import { useUserStore } from '@/store/modules/user'
   import { useDesign } from '@/hooks/web/useDesign'
   import headerImg from '@/assets/images/header.jpg'
@@ -61,10 +60,6 @@
 
   function openMOdel() {
     mpm.value.show()
-  }
-
-  function openDoc() {
-    openWindow(DOC_URL)
   }
 
   function handleMenuClick(e: MenuInfo) {
