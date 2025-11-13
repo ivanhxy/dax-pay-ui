@@ -18,19 +18,12 @@ export default defineApplicationConfig({
       host: true,
       port: 3300,
       proxy: {
-        // 运营管理端
-        '/server': {
+        // 统一 API 代理
+        '/api': {
           target: 'http://127.0.0.1:9999',
           changeOrigin: true,
           ws: true,
-          rewrite: (path) => path.replace(new RegExp(`^/server`), ''),
-        },
-        // 商户端
-        '/merchant': {
-          target: 'http://127.0.0.1:9999',
-          changeOrigin: true,
-          ws: true,
-          rewrite: (path) => path.replace(new RegExp(`^/merchant`), ''),
+          rewrite: (path) => path.replace(new RegExp(`^/api`), ''),
         },
       },
       warmup: {
